@@ -1,0 +1,18 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+header{background: url(img/bgheader.jpg) 60% 50% /cover;}
+:root { --blue: #6bc2f1 }
+.bg-blue{background: var(--blue);}
+.bg-grey{background: #f1f1f1;}
+.bg-darkblue{background: #072035;}
+.text-blue { color: var(--blue) }
+.vh-50 { height: 50vh; }
+#art1 { background: url('img/art1.jpg') center/cover }
+#art2 { background: url('img/art2.jpg') center/cover }
+.blue-btn{
+  border: 2px solid var(--blue)!important;
+}
+
