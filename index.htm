@@ -6,335 +6,507 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <title>Medical</title>
+  <title>Medical — World-Class Healthcare</title>
 </head>
 
 <body>
-  <header class="vh-100">
-    <nav class="navbar fixed-top bg-opacity-75 navbar-expand-lg bg-body-tertiary">
-      <div class="container">
-        <a class="navbar-brand" href="#"><img src="img/Medical.png" alt="Medical logo"></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav me-auto mb-2 mb-lg-0 mx-5 fw-bold">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">About us</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Services</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Portfolio</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Blog</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#">Contact</a>
-            </li>
-          </ul>
-          <button class="btn text-uppercase bg-blue border-0 text-white rounded-0 px-4" type="submit">Get
-            Started</button>
-        </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar fixed-top navbar-expand-lg" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="img/Medical.png" alt="Medical logo" height="36">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+        </ul>
+        <button class="btn btn-gradient px-4 py-2" type="button">Get Started</button>
       </div>
-    </nav>
-    <div class="container d-flex justify-content-center align-items-center h-100 ">
-      <div class="row ">
-        <div class="col-lg-6 ">
-          <div class="card bg-transparent border-0">
-            <div class="card-body text-white">
-              <h1 class="card-title">The best doctors
-                in <b>Medicine</b>!</h1>
-              <h5 class="card-subtitle">in the world of modern medicine!</h5>
-              <p class="card-text py-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero dicta quibusdam
-                reiciendis voluptas est deserunt? Some quick example text to build on the card title and make up the
-                bulk of the card’s content.</p>
-              <button class="btn text-uppercase bg-light border-0  rounded-0 px-4 text-dark" type="submit">Get Started
-                now</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero-section vh-100 position-relative overflow-hidden">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <!-- Floating orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+
+    <div class="container position-relative h-100 d-flex align-items-center" style="padding-top:140px">
+      <div class="row">
+        <div class="col-lg-7">
+          <h1 class="hero-title reveal-up delay-1">
+            The Best Doctors<br>in <em>Medicine</em>!
+          </h1>
+          <p class="hero-subtitle reveal-up delay-2">
+            In the world of modern medicine — precision, compassion,<br>
+            and cutting-edge care for every patient.
+          </p>
+          <div class="d-flex gap-3 flex-wrap reveal-up delay-3">
+            <button class="btn btn-gradient px-5 py-3">Get Started Now</button>
+            <button class="btn btn-outline-hero px-5 py-3">Learn More</button>
+          </div>
+          <!-- Stats -->
+          <div class="hero-stats reveal-up delay-4">
+            <div class="stat-item">
+              <span class="stat-num">98%</span>
+              <span class="stat-label">Patient Satisfaction</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">200+</span>
+              <span class="stat-label">Expert Doctors</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-num">24/7</span>
+              <span class="stat-label">Emergency Care</span>
             </div>
           </div>
         </div>
       </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
     </div>
   </header>
+
   <main>
-    <div class="bg-white">
+
+    <!-- WHY US -->
+    <section class="section-why bg-white">
       <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6 py-5 ">
-            <div class="card bg-transparent border-0">
-              <div class="card-body text-dark">
-                <h6 class="card-subtitle text-uppercase text-blue">WELCOME TO clinic</h6>
-                <h2 class="card-title">Why you should choose us ?</h2>
-                <p class="card-text py-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero dicta quibusdam
-                  reiciendis voluptas est deserunt? Some quick example text to build on the card title and make up the
-                  bulk of the card’s content.</p>
-                <a class="btn btn-primary bg-mavi border-0 rounded-0 text-uppercase">Get started now</a>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal-left">
+            <span class="section-eyebrow">Welcome to Clinic</span>
+            <h2 class="section-title">Why You Should<br>Choose <span class="text-gradient">Us?</span></h2>
+            <p class="section-text">
+              We combine world-class expertise with compassionate care. Our team of specialists
+              uses the most advanced technologies to ensure the best outcomes for every patient.
+            </p>
+            <ul class="feature-list">
+              <li><span class="check-icon">✓</span> Board-certified specialists in every field</li>
+              <li><span class="check-icon">✓</span> State-of-the-art diagnostic equipment</li>
+              <li><span class="check-icon">✓</span> Personalized treatment plans</li>
+              <li><span class="check-icon">✓</span> Multilingual patient support</li>
+            </ul>
+            <a class="btn btn-gradient mt-3 px-5 py-3">Get Started Now</a>
+          </div>
+          <div class="col-lg-6 reveal-right">
+            <div class="doctor-img-wrap">
+              <div class="doctor-glow"></div>
+              <img class="doctor-img" src="img/doctor.webp" alt="Doctor">
+              <div class="doctor-card floating">
+                <span class="dc-icon">🏆</span>
+                <div>
+                  <div class="dc-title">Award Winning</div>
+                  <div class="dc-sub">Best Clinic 2024</div>
+                </div>
               </div>
             </div>
           </div>
-          <div class="col-lg-6 py-5">
-            <img class="w-100" src="img/doctor.webp" alt="">
-          </div>
         </div>
       </div>
-    </div>
-    <div class="bg-blue">
+    </section>
+
+    <!-- FEATURES SPLIT -->
+    <section class="section-features">
       <div class="container-fluid px-0">
-        <div class="row">
-          <div class="col-lg-6  vh-50  d-flex align-items-center text-center order-lg-1">
-            <div class="card bg-transparent border-0">
-              <div class="card-body text-white">
-                <h6 class="card-subtitle text-uppercase mb-2">features</h6>
-                <h2 class="card-title">Professional surgeons</h2>
-                <p class="card-text mt-2 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                  tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                  ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                  voluptate velit esse cillum.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6  d-flex  vh-50 " id="art1">
-          </div>
-          <div class="col-lg-6 vh-50  d-flex align-items-center text-center order-lg-1">
-            <div class="card bg-transparent border-0">
-              <div class="card-body text-white">
-                <h6 class="card-subtitle text-uppercase mb-2">features</h6>
-                <h2 class="card-title">Emergency care for children</h2>
-                <p class="card-text mt-2 ">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
-                  tempor
-                  incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
-                  ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
-                  voluptate velit esse cillum</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-6  d-flex  vh-50 order-lg-1 " id="art2">
-          </div>
-        </div>
-      </div>
-    </div>
+        <div class="row g-0">
 
-    <div class="bg-white py-5">
-      <div class="container">
-        <div class="row  align-items-center text-center">
-          <div class="col-lg-4 ">
-            <div class="card border-0">
-              <div class="card-body px-3 py-4">
-                <img src="img/icon1.svg" class="mb-3" height="50" alt="">
-                <h5 class="card-title mb-2 fw-semibold">Modern Medicines</h5>
-                <p class="card-text">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                </p>
-              </div>
+          <div class="col-lg-6 feature-text-col reveal-left" style="background: linear-gradient(135deg,#6bc2f1 0%,#3a9fd4 100%)">
+            <div class="feature-text-inner">
+              <span class="feature-tag">Features</span>
+              <h2>Professional<br>Surgeons</h2>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+              <a href="#" class="btn btn-outline-white mt-2">Learn More →</a>
             </div>
           </div>
-          <div class="col-lg-4 ">
-            <div class="card border-0">
-              <div class="card-body px-3 py-4">
-                <img src="img/icon2.svg" class="mb-3" height="50" alt="">
-                <h5 class="card-title mb-2 fw-semibold">Perfect Personal</h5>
-                <p class="card-text">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 ">
-            <div class="card border-0">
-              <div class="card-body px-3 py-4">
-                <img src="img/icon3.svg" class="mb-3" height="50" alt="">
-                <h5 class="card-title mb-2 fw-semibold">Health Prevention</h5>
-                <p class="card-text">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4  ">
-            <div class="card border-0">
-              <div class="card-body px-3 py-4">
-                <img src="img/icon4.svg" class="mb-3" height="50" alt="">
-                <h5 class="card-title mb-2 fw-semibold">First Medical Aid</h5>
-                <p class="card-text">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 ">
-            <div class="card border-0">
-              <div class="card-body px-3 py-4">
-                <img src="img/icon5.svg" class="mb-3" height="50" alt="">
-                <h5 class="card-title mb-2 fw-semibold">Biological Analysis</h5>
-                <p class="card-text">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-lg-4 ">
-            <div class="card border-0">
-              <div class="card-body px-3 py-4">
-                <img src="img/icon6.svg" class="mb-3" height="50" alt="">
-                <h5 class="card-title mb-2 fw-semibold">Private Doctor</h5>
-                <p class="card-text">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor
-                </p>
-              </div>
-            </div>
-          </div>
+          <div class="col-lg-6 feature-img-col" id="art1"></div>
 
+          <div class="col-lg-6 feature-img-col order-lg-1" id="art2"></div>
+          <div class="col-lg-6 feature-text-col reveal-right order-lg-2" style="background: linear-gradient(135deg,#072035 0%,#0d3a5e 100%)">
+            <div class="feature-text-inner">
+              <span class="feature-tag">Features</span>
+              <h2>Emergency Care<br>for Children</h2>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
+                quis nostrud exercitation ullamco laboris.</p>
+              <a href="#" class="btn btn-outline-white mt-2">Learn More →</a>
+            </div>
+          </div>
 
         </div>
       </div>
-    </div>
-    <div class="bg-grey py-5">
+    </section>
+
+    <!-- SERVICES CARDS -->
+    <section class="section-services bg-white py-6">
       <div class="container">
+        <div class="text-center mb-5 reveal-up">
+          <span class="section-eyebrow">What We Offer</span>
+          <h2 class="section-title">Our <span class="text-gradient">Services</span></h2>
+        </div>
         <div class="row g-4">
-
-          <div class="col-12 col-md-6 col-lg-4">
-            <img src="img/md1.png" class="img-fluid w-100" alt="">
+          <div class="col-lg-4 col-md-6 reveal-up delay-1">
+            <div class="service-card">
+              <div class="service-icon-wrap"><img src="img/icon1.svg" height="50" alt=""></div>
+              <h5>Modern Medicines</h5>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+              <a href="#" class="service-link">Learn more <span>→</span></a>
+            </div>
           </div>
-
-          <div class="col-12 col-md-6 col-lg-4">
-            <img src="img/md2.png" class="img-fluid w-100" alt="">
+          <div class="col-lg-4 col-md-6 reveal-up delay-2">
+            <div class="service-card">
+              <div class="service-icon-wrap"><img src="img/icon2.svg" height="50" alt=""></div>
+              <h5>Perfect Personal</h5>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+              <a href="#" class="service-link">Learn more <span>→</span></a>
+            </div>
           </div>
-
-          <div class="col-12 col-md-6 col-lg-4">
-            <img src="img/md3.png" class="img-fluid w-100" alt="">
+          <div class="col-lg-4 col-md-6 reveal-up delay-3">
+            <div class="service-card">
+              <div class="service-icon-wrap"><img src="img/icon3.svg" height="50" alt=""></div>
+              <h5>Health Prevention</h5>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+              <a href="#" class="service-link">Learn more <span>→</span></a>
+            </div>
           </div>
-
-          <div class="col-12 col-md-6 col-lg-4">
-            <img src="img/md4.png" class="img-fluid w-100" alt="">
+          <div class="col-lg-4 col-md-6 reveal-up delay-1">
+            <div class="service-card">
+              <div class="service-icon-wrap"><img src="img/icon4.svg" height="50" alt=""></div>
+              <h5>First Medical Aid</h5>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+              <a href="#" class="service-link">Learn more <span>→</span></a>
+            </div>
           </div>
-
-          <div class="col-12 col-md-6 col-lg-4">
-            <img src="img/md5.png" class="img-fluid w-100" alt="">
+          <div class="col-lg-4 col-md-6 reveal-up delay-2">
+            <div class="service-card">
+              <div class="service-icon-wrap"><img src="img/icon5.svg" height="50" alt=""></div>
+              <h5>Biological Analysis</h5>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+              <a href="#" class="service-link">Learn more <span>→</span></a>
+            </div>
           </div>
-
-          <div class="col-12 col-md-6 col-lg-4">
-            <img src="img/md6.png" class="img-fluid w-100" alt="">
+          <div class="col-lg-4 col-md-6 reveal-up delay-3">
+            <div class="service-card">
+              <div class="service-icon-wrap"><img src="img/icon6.svg" height="50" alt=""></div>
+              <h5>Private Doctor</h5>
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor.</p>
+              <a href="#" class="service-link">Learn more <span>→</span></a>
+            </div>
           </div>
-
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="bg-blue py-5">
+    <!-- DOCTORS GRID -->
+    <section class="section-doctors py-6" style="background:#f8fafc">
       <div class="container">
-        <div id="aboutSlider" class="carousel slide text-center" data-bs-ride="carousel">
+        <div class="text-center mb-5 reveal-up">
+          <span class="section-eyebrow">Our Team</span>
+          <h2 class="section-title">Meet Our <span class="text-gradient">Doctors</span></h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4 reveal-up delay-1">
+            <div class="doctor-grid-card">
+              <img src="img/md1.png" class="img-fluid w-100" alt="">
+              <div class="doctor-grid-overlay">
+                <h6>Dr. Name</h6>
+                <p>Cardiologist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal-up delay-2">
+            <div class="doctor-grid-card">
+              <img src="img/md2.png" class="img-fluid w-100" alt="">
+              <div class="doctor-grid-overlay">
+                <h6>Dr. Name</h6>
+                <p>Surgeon</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal-up delay-3">
+            <div class="doctor-grid-card">
+              <img src="img/md3.png" class="img-fluid w-100" alt="">
+              <div class="doctor-grid-overlay">
+                <h6>Dr. Name</h6>
+                <p>Pediatrician</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal-up delay-1">
+            <div class="doctor-grid-card">
+              <img src="img/md4.png" class="img-fluid w-100" alt="">
+              <div class="doctor-grid-overlay">
+                <h6>Dr. Name</h6>
+                <p>Neurologist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal-up delay-2">
+            <div class="doctor-grid-card">
+              <img src="img/md5.png" class="img-fluid w-100" alt="">
+              <div class="doctor-grid-overlay">
+                <h6>Dr. Name</h6>
+                <p>Oncologist</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4 reveal-up delay-3">
+            <div class="doctor-grid-card">
+              <img src="img/md6.png" class="img-fluid w-100" alt="">
+              <div class="doctor-grid-overlay">
+                <h6>Dr. Name</h6>
+                <p>Dermatologist</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section-testimonials py-6">
+      <div class="container">
+        <div class="text-center mb-5 reveal-up">
+          <span class="section-eyebrow" style="color:rgba(255,255,255,0.7)">Testimonials</span>
+          <h2 class="section-title text-white">What Patients <span style="font-style:italic">Say</span></h2>
+        </div>
+        <div id="aboutSlider" class="carousel slide" data-bs-ride="carousel">
           <div class="carousel-inner">
             <div class="carousel-item active">
-              <img src="img/slider.svg" alt="" class="mb-3">
-              <p class="text-white fs-5">
-                This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet. Aenean
-                sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem nibh id elit. Duis
-                sed odio sit amet nibh vulputate cursus a sit amet mauris. Morbi accumsan ipsum velit. Nam nec tellus a
-                odio tincidunt auctor a ornare odio. Sed non mauris vitae erat consequat auctor eu in elit.
-              </p>
-              <h3 class="text-white mt-3">John Doe</h3>
-              <h6 class="text-white">CEO TENGKUREP</h6>
+              <div class="testimonial-card reveal-up">
+                <img src="img/slider.svg" alt="" class="quote-icon mb-4">
+                <p class="testimonial-text">
+                  This is Photoshop's version of Lorem Ipsum. Proin gravida nibh vel velit auctor aliquet.
+                  Aenean sollicitudin, lorem quis bibendum auctor, nisi elit consequat ipsum, nec sagittis sem.
+                </p>
+                <div class="testimonial-author">
+                  <img src="img/pp1.png" class="author-avatar" alt="">
+                  <div>
+                    <h5 class="author-name">John Doe</h5>
+                    <span class="author-role">CEO, TENGKUREP</span>
+                  </div>
+                </div>
+              </div>
             </div>
-          </div>  
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-              <img src="img/pp1.png" data-slide="0" class="active">
-              <img src="img/pp2.png" data-slide="1">
-              <img src="img/pp3.png" data-slide="2">
-              <img src="img/pp4.png" data-slide="3">
-              <img src="img/pp5.png" data-slide="4">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-     
+            <div class="carousel-item">
+              <div class="testimonial-card reveal-up">
+                <img src="img/slider.svg" alt="" class="quote-icon mb-4">
+                <p class="testimonial-text">
+                  Exceptional care and dedication from every member of the team. I felt supported
+                  throughout my entire treatment journey. Highly recommended!
+                </p>
+                <div class="testimonial-author">
+                  <img src="img/pp2.png" class="author-avatar" alt="">
+                  <div>
+                    <h5 class="author-name">Jane Smith</h5>
+                    <span class="author-role">Patient</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="testimonial-card reveal-up">
+                <img src="img/slider.svg" alt="" class="quote-icon mb-4">
+                <p class="testimonial-text">
+                  The doctors here are truly world-class. The level of professionalism and
+                  compassion is unmatched. I am grateful for the incredible care I received.
+                </p>
+                <div class="testimonial-author">
+                  <img src="img/pp3.png" class="author-avatar" alt="">
+                  <div>
+                    <h5 class="author-name">Robert Chen</h5>
+                    <span class="author-role">Patient</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Avatar navigation -->
+          <div class="testimonial-avatars">
+            <img src="img/pp1.png" class="t-avatar active" data-bs-target="#aboutSlider" data-bs-slide-to="0" alt="">
+            <img src="img/pp2.png" class="t-avatar" data-bs-target="#aboutSlider" data-bs-slide-to="1" alt="">
+            <img src="img/pp3.png" class="t-avatar" data-bs-target="#aboutSlider" data-bs-slide-to="2" alt="">
+            <img src="img/pp4.png" class="t-avatar" data-bs-target="#aboutSlider" data-bs-slide-to="3" alt="">
+            <img src="img/pp5.png" class="t-avatar" data-bs-target="#aboutSlider" data-bs-slide-to="4" alt="">
+          </div>
+
+          <!-- Prev/Next -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#aboutSlider" data-bs-slide="prev">
+            <span class="custom-carousel-btn">‹</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#aboutSlider" data-bs-slide="next">
+            <span class="custom-carousel-btn">›</span>
+          </button>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="bg-white py-5">
+    <!-- CONTACT -->
+    <section class="section-contact bg-white py-6">
       <div class="container">
         <div class="row justify-content-center">
-
-          <div class="col-lg-6 text-center mb-4">
-            <h2>Contact Us</h2>
-            
+          <div class="col-lg-6 text-center mb-5 reveal-up">
+            <span class="section-eyebrow">Reach Out</span>
+            <h2 class="section-title">Contact <span class="text-gradient">Us</span></h2>
+            <p class="section-text">Have a question or want to book an appointment? We're here to help.</p>
           </div>
-
-          <div class="col-lg-8">
-            <form class="row g-3">
-
-              <div class="col-md-12">
-                <input type="text" class="form-control" placeholder="Name">
+          <div class="col-lg-8 reveal-up delay-1">
+            <form class="contact-form row g-3">
+              <div class="col-md-6">
+                <div class="form-floating">
+                  <input type="text" class="form-control" id="floatName" placeholder="Name">
+                  <label for="floatName">Full Name</label>
+                </div>
               </div>
-
-              <div class="col-md-12">
-                <input type="email" class="form-control" placeholder="Email">
+              <div class="col-md-6">
+                <div class="form-floating">
+                  <input type="email" class="form-control" id="floatEmail" placeholder="Email">
+                  <label for="floatEmail">Email Address</label>
+                </div>
               </div>
-
               <div class="col-md-12">
-                <input type="text" class="form-control" placeholder="Subject">
+                <div class="form-floating">
+                  <input type="text" class="form-control" id="floatSubject" placeholder="Subject">
+                  <label for="floatSubject">Subject</label>
+                </div>
               </div>
-
               <div class="col-12">
-                <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+                <div class="form-floating">
+                  <textarea class="form-control" placeholder="Message" id="floatMsg" style="height:130px"></textarea>
+                  <label for="floatMsg">Your Message</label>
+                </div>
               </div>
-
               <div class="col-12 text-center">
-                <button type="submit" class="btn text-blue border border-2 rounded-0 blue-btn">Submit</button>
+                <button type="submit" class="btn btn-gradient px-6 py-3">Send Message →</button>
               </div>
-
             </form>
           </div>
-
         </div>
       </div>
-    </div>
+    </section>
+
   </main>
-<footer class="bg-darkblue text-white py-5">
-  <div class="container">
-    <div class="row ">
 
-      <div class="col-md-4 mb-4 px-3">
-        <h5 class="fs-4">Medical</h5>
-        <p class="fw-light">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-        <p class="fw-light">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit,
-          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        </p>
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="footer-glow"></div>
+    <div class="container position-relative">
+      <div class="row g-4 pb-5">
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-logo">Medical</h5>
+          <p class="footer-text">Providing world-class healthcare with compassion and cutting-edge technology.</p>
+          <div class="social-links mt-3">
+            <a href="#" class="social-btn">f</a>
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">tw</a>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-heading">New York</h5>
+          <p class="footer-text">709 Honey Creek Dr.</p>
+          <p class="footer-text">New York, NY 10028</p>
+          <p class="footer-text">1-888-299-2000</p>
+          <p class="footer-text">yourmail@company.com</p>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h5 class="footer-heading">London</h5>
+          <p class="footer-text">4851 Willow Greene Drive</p>
+          <p class="footer-text">Montgomery, AL 36109</p>
+          <p class="footer-text">1-888-299-2000</p>
+          <p class="footer-text">yourmail@company.com</p>
+        </div>
       </div>
-
-      <div class="col-md-4 mb-4 px-3">
-        <h5  class="fs-4">New York</h5>
-        <p class="fw-light">709 Honey Creek Dr.</p>
-        <p class="fw-light">New York</p>
-        <p class="fw-light">NY 10028</p>
-        <p class="fw-light">1-888-299-2000</p>
-        <p class="fw-light">yourmail@company.com</p>
+      <div class="footer-bottom">
+        <p>© 2025 Medical. All rights reserved.</p>
       </div>
-
-      <div class="col-md-4 mb-4 px-3">
-        <h5  class="fs-4">London</h5>
-        <p class="fw-light">4851 Willow Greene Drive</p>
-        <p class="fw-light">Montgomery</p>
-        <p class="fw-light">AL 36109</p>
-        <p class="fw-light">1-888-299-2000</p>
-        <p class="fw-light">yourmail@company.com</p>
-      </div>
-
     </div>
-  </div>
-</footer>
+  </footer>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
     crossorigin="anonymous"></script>
-</body>
+  <script>
+    // ── Navbar scroll effect ──
+    const nav = document.getElementById('mainNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
 
+    // ── Scroll reveal ──
+    const revealEls = document.querySelectorAll(
+      '.reveal-up, .reveal-left, .reveal-right'
+    );
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          observer.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => observer.observe(el));
+
+    // ── Testimonial avatar sync ──
+    const carousel = document.getElementById('aboutSlider');
+    const avatars = document.querySelectorAll('.t-avatar');
+    carousel.addEventListener('slid.bs.carousel', e => {
+      avatars.forEach(a => a.classList.remove('active'));
+      if (avatars[e.to]) avatars[e.to].classList.add('active');
+    });
+
+    // ── Counter animation ──
+    function animateCounter(el, target, suffix = '') {
+      let start = 0;
+      const dur = 1800;
+      const step = 16;
+      const increment = target / (dur / step);
+      const timer = setInterval(() => {
+        start += increment;
+        if (start >= target) { start = target; clearInterval(timer); }
+        el.textContent = Math.floor(start) + suffix;
+      }, step);
+    }
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          const nums = e.target.querySelectorAll('.stat-num');
+          nums.forEach(n => {
+            const txt = n.textContent;
+            const suffix = txt.replace(/\d/g, '');
+            const num = parseInt(txt);
+            animateCounter(n, num, suffix);
+          });
+          statsObserver.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.5 });
+    const heroStats = document.querySelector('.hero-stats');
+    if (heroStats) statsObserver.observe(heroStats);
+  </script>
+</body>
 </html>
